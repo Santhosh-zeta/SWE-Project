@@ -28,4 +28,4 @@ pnpm-debug.log*
 # Misc
 .DS_Store
 *.pem
-config.bat
+.env
